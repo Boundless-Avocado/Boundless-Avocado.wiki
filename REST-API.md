@@ -1,14 +1,14 @@
 ### POST /api/groups/
 Creates a new group
-*request body:* {name: GROUPNAME}
+* *request body:* {name: GROUPNAME}
 
 ### GET /api/groups/
 Browse all groups
-*response body:* array of all groups
+* *response body:* array of all groups
 
 ### POST /api/groups/:group
 Join a particular group
-*request body:* {username: USER}
+* *request body:* {username: USER}
 
 ### POST /api/groups/:group/pings/
 Ping every member of the group

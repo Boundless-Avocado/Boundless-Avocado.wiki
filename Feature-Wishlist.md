@@ -17,6 +17,8 @@ Location aware invitations
 * don't send pings to people too far away
 
 [Group descriptions](https://github.com/Boundless-Avocado/Boundless-Avocado/issues/15)
+* May want to include short group descriptions to database
+* Which users get to decide a group's Short Description? What happens when that user leaves?
 
 Authentication & Security
 * currently no passwords

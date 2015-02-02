@@ -1,14 +1,14 @@
 ### Groups:
 
-Browse all groups -- **GET /api/groups/**
+#### Browse all groups -- **GET /api/groups/**
 * *response body:* array of all groups
 
-Creates a new group -- **POST /api/groups/**
+#### Creates a new group -- **POST /api/groups/**
 * *request body:* {name: GROUPNAME}
 
-List all members of a group -- **GET /api/groups/:group/**
+#### List all members of a group -- **GET /api/groups/:group/**
 
-Join a particular group -- **POST /api/groups/:group**
+#### Join a particular group -- **POST /api/groups/:group**
 * *request body:* {username: USER}
 
 See a groups history of pings -- **GET /api/groups/:group/pings**

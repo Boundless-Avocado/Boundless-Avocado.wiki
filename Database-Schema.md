@@ -4,6 +4,9 @@ Here's our first swing at designing the database schema:
 
 `memberships` is a join table connecting `groups` and `users` in a many-to-many relationship
 
+------------
+
+We use Sequelize as an ORM for querying, which connects to a SQLite database for simplicity in local dev and deployment.
 
 ------------
 

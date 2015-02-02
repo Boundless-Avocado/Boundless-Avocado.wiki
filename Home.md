@@ -1,1 +1,1 @@
-Welcome to the Boundless-Avocado wiki!
+Welcome to the Boundless-Avocado wiki.

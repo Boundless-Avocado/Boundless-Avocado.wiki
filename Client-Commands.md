@@ -1,5 +1,3 @@
-## Client Commands:
-
 Send in SMS body, or email subject. Commands are not case-sensitive, group names are.
 
 

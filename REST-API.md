@@ -1,31 +1,44 @@
 ### Groups:
 
 #### Browse all groups — GET /api/groups/
-* *response body:* array of all groups
+* response body: array of all group objects
 
 #### Creates a new group — POST /api/groups/
-* *request body:* {name: GROUPNAME}
+* request body: `{name: *GROUPNAME*, username: *USERNAME*}`
 
 #### List all members of a group — GET /api/groups/:group/
+* response body: array of member objects in that group
 
-#### Join a particular group — POST /api/groups/:group
-* *request body:* {username: USER}
+#### Join a particular group — POST /api/groups/:group/
+* request body: `{username: *USER*}`
 
-#### See a groups history of pings — GET /api/groups/:group/pings
+#### See a groups history of pings — GET /api/groups/:group/pings/
+* response body: array of ping objects for that group
 
 #### Ping every member of the group — POST /api/groups/:group/pings/
+* request body: `{username: *USER*}`
 
+------------
 
 ### Users:
 
+#### List all users — GET /api/users/
+* response body: array of all user objects
+
+#### Create a new user — POST /api/users/
+* request body: `{username: *USERNAME*, phone: *10-digit-number*, email: *emailAddress*}
+
+
+
+------------
 
 ### Clients:
 
-#### Send sms data from Twilio — POST /api/clients/twilio
+#### Send sms data from Twilio — POST /api/clients/twilio/
 
-#### Send email data from Sendgrid - POST /api/clients/sendgrid
+#### Send email data from Sendgrid - POST /api/clients/sendgrid/
 
--------
+------------
 
 ### Out-of-date
 

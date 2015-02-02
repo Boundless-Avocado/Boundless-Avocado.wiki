@@ -26,9 +26,10 @@
 * response body: array of all user objects
 
 #### Create a new user — POST /api/users/
-* request body: `{username: *USERNAME*, phone: *10-digit-number*, email: *emailAddress*}
+* request body: `{username: *USERNAME*, phone: *10-digit-number*, email: *emailAddress*}`
 
-
+#### Get all of users memberships — GET /api/users/:user/groups/
+* response body: array of groups that user belongs to
 
 ------------
 

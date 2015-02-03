@@ -1,6 +1,9 @@
 Leave group
 * toggle the active flag in the memberships table
 
+Automate replies from Clients
+* If user sends an email or sms that doesn't match syntax, send them a helpful reply
+
 Password protected groups
 * add a password to certain groups if they are private
 

@@ -16,7 +16,7 @@ Mute channels
 
 Invite users via clients
 * Easier way to get friends onto the platform
-* `INVITE 4158675809 basketball`
+* example: `INVITE 4158675809 basketball`
 * then they get a message asking if they want to join the group
 
 Location aware invitations

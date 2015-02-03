@@ -7,6 +7,13 @@ Automate replies from Clients
 `HELP` command for clients
 * teach new users how to use the clients
 
+Command Line Client
+* use something like [node-cli](https://www.npmjs.com/package/node-cli)
+
+Version the api:
+* e.g. **api/v1/** to ensure backwards compatibility with future breaking changes
+* would increment to api/v2 , v3, etc on each breaking change
+
 Password protected groups
 * add a password to certain groups if they are private
 

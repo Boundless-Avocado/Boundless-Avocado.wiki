@@ -12,7 +12,7 @@ Command Line Client
 
 Version the api:
 * e.g. **api/v1/** to ensure backwards compatibility with future breaking changes
-* would increment to api/v2 , v3, etc on each breaking change
+* would increment to api/v2 , api/v3, etc on each breaking change
 
 Password protected groups
 * add a password to certain groups if they are private

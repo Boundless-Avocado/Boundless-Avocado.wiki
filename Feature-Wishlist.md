@@ -1,3 +1,6 @@
+Leave group
+* toggle the active flag in the memberships table
+
 Password protected groups
 * add a password to certain groups if they are private
 

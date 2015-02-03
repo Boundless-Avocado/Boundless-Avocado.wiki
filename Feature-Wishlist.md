@@ -4,7 +4,7 @@ Leave group
 Automate replies from Clients
 * If user sends an email or sms that doesn't match syntax, send them a helpful reply
 
-HELP command for clients
+`HELP` command for clients
 * teach new users how to use the clients
 
 Password protected groups
